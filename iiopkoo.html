@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Business</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{background:#0b0b0b;color:#fff}
+header{position:fixed;top:0;left:0;right:0;background:rgba(0,0,0,.85);z-index:10}
+nav{display:flex;justify-content:space-between;align-items:center;padding:12px 16px}
+.logo{color:#d4af37;font-size:18px;font-weight:bold}
+
+/* GORIZONTAL MENYU */
+.menu{
+  display:flex;
+  overflow-x:auto;
+  white-space:nowrap;
+  max-width:70vw;
+}
+.menu a{
+  display:inline-block;
+  color:#fff;margin:0 4px;text-decoration:none;font-size:12px;
+  padding:4px 6px;border-radius:6px
+}
+.menu a:hover{color:#d4af37;background:rgba(255,255,255,.1)}
+.menu::-webkit-scrollbar{height:4px}
+.menu::-webkit-scrollbar-thumb{background:#d4af37;border-radius:4px}
+
+section{min-height:100vh;padding:90px 16px;display:none}
+section.active{display:block}
+.hero{background:linear-gradient(135deg,#000,#1a1a1a)}
+.btn{display:inline-block;margin-top:16px;padding:10px 18px;border:1px solid #d4af37;color:#d4af37}
+.card{background:#111;padding:16px;border-radius:12px;margin:10px 0}
+footer{padding:30px 16px;text-align:center;color:#777}
+input,textarea{width:100%;padding:8px;border-radius:8px;border:none;background:#222;color:#fff}
+.float{position:fixed;right:16px;padding:10px 14px;border-radius:10px;color:#fff}
+.tg{bottom:70px;background:#0088cc}
+.wa{bottom:20px;background:#25d366}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <div class="logo">Premium Business</div>
+    <div class="menu">
+      <a href="#" onclick="openPage(1)">1</a><a href="#" onclick="openPage(2)">2</a>
+      <a href="#" onclick="openPage(3)">3</a><a href="#" onclick="openPage(4)">4</a>
+      <a href="#" onclick="openPage(5)">5</a><a href="#" onclick="openPage(6)">6</a>
+      <a href="#" onclick="openPage(7)">7</a><a href="#" onclick="openPage(8)">8</a>
+      <a href="#" onclick="openPage(9)">9</a><a href="#" onclick="openPage(10)">10</a>
+      <a href="#" onclick="openPage(11)">11</a><a href="#" onclick="openPage(12)">12</a>
+      <a href="#" onclick="openPage(13)">13</a><a href="#" onclick="openPage(14)">14</a>
+      <a href="#" onclick="openPage(15)">15</a><a href="#" onclick="openPage(16)">16</a>
+      <a href="#" onclick="openPage(17)">17</a><a href="#" onclick="openPage(18)">18</a>
+      <a href="#" onclick="openPage(19)">19</a><a href="#" onclick="openPage(20)">20</a>
+      <a href="#" onclick="openPage(21)">21</a><a href="#" onclick="openPage(22)">22</a>
+      <a href="#" onclick="openPage(23)">23</a><a href="#" onclick="openPage(24)">24</a>
+      <a href="#" onclick="openPage(25)">25</a><a href="#" onclick="openPage(26)">26</a>
+      <a href="#" onclick="openPage(27)">27</a><a href="#" onclick="openPage(28)">28</a>
+      <a href="#" onclick="openPage(29)">29</a><a href="#" onclick="openPage(30)">30</a>
+    </div>
+  </nav>
+</header>
+
+<!-- 1 -->
+<section id="p1" class="hero active">
+  <h1>Premium Business</h1>
+  <p>Zamonaviy biznes uchun kuchli platforma.</p>
+  <a class="btn" href="#" onclick="openPage(3)">Xizmatlar</a>
+</section>
+
+<!-- 2–30 -->
+<section id="p2"><h2>2. Biz haqimizda</h2><div class="card">Kompaniya haqida.</div></section>
+<section id="p3"><h2>3. Xizmatlar</h2><div class="card">Veb, Dizayn, Marketing</div></section>
+<section id="p4"><h2>4. Mahsulotlar</h2><div class="card">Biznes / Premium paketlar</div></section>
+<section id="p5"><h2>5. Narxlar</h2><div class="card">Start $99, Biznes $299, Premium $599</div></section>
+<section id="p6"><h2>6. Portfolio</h2><div class="card">Loyihalar</div></section>
+<section id="p7"><h2>7. Jamoa</h2><div class="card">Malak – Dizayner</div></section>
+<section id="p8"><h2>8. Mijozlar fikri</h2><div class="card">A’lo xizmat!</div></section>
+<section id="p9"><h2>9. Blog</h2><div class="card">Maqolalar</div></section>
+<section id="p10"><h2>10. Blog 1</h2><div class="card">Post</div></section>
+<section id="p11"><h2>11. Blog 2</h2><div class="card">Post</div></section>
+<section id="p12"><h2>12. Yangiliklar</h2><div class="card">News</div></section>
+<section id="p13"><h2>13. Aksiya</h2><div class="card">20% chegirma</div></section>
+<section id="p14"><h2>14. FAQ</h2><div class="card">Savol/Javob</div></section>
+<section id="p15"><h2>15. Hamkorlar</h2><div class="card">Payme, Click</div></section>
+<section id="p16"><h2>16. Aloqa</h2><div class="card"><input placeholder="Ism"><br><br><input placeholder="Telefon"><br><br><textarea placeholder="Xabar"></textarea></div></section>
+<section id="p17"><h2>17. Xarita</h2><div class="card">Manzil</div></section>
+<section id="p18"><h2>18. Buyurtma</h2><div class="card">Buyurtma berish</div></section>
+<section id="p19"><h2>19. To‘lov</h2><div class="card">Payme/Click (demo)</div></section>
+<section id="p20"><h2>20. Galereya</h2><div class="card">Rasmlar</div></section>
+<section id="p21"><h2>21. Video</h2><div class="card">Video</div></section>
+<section id="p22"><h2>22. Sertifikatlar</h2><div class="card">ISO</div></section>
+<section id="p23"><h2>23. Jarayon</h2><div class="card">Bosqichlar</div></section>
+<section id="p24"><h2>24. Statistika</h2><div class="card">100+ loyiha</div></section>
+<section id="p25"><h2>25. Rezyume</h2><div class="card">Yuklash</div></section>
+<section id="p26"><h2>26. Vakansiya</h2><div class="card">Ish o‘rinlari</div></section>
+<section id="p27"><h2>27. Maxfiylik</h2><div class="card">Policy</div></section>
+<section id="p28"><h2>28. Shartlar</h2><div class="card">Terms</div></section>
+<section id="p29"><h2>29. 404</h2><div class="card">Topilmadi</div></section>
+<section id="p30"><h2>30. Admin</h2><div class="card">Demo</div></section>
+
+<a class="float tg" href="#">Telegram</a>
+<a class="float wa" href="#">WhatsApp</a>
+
+<footer>© 2026 Premium Business</footer>
+
+<script>
+function openPage(n){
+  var pages=document.querySelectorAll("section");
+  for(var i=0;i<pages.length;i++){pages[i].classList.remove("active");}
+  document.getElementById("p"+n).classList.add("active");
+  window.scrollTo(0,0);
+}
+</script>
+
+</body>
+</html>
